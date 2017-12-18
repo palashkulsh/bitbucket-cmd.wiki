@@ -36,6 +36,6 @@ Now everytime you commit some changes locally, your pull request would get stale
 **Automatic**
 1. bitbucket pr -c
     *     This will do all the steps mentioned above in manual steps in just one line. 
-    *     Yes you create and update the PR with single statement itself. Nothing special to remember.
+    *     Yes you create and update the PR with single statement itself.
 
 Voila your pull request is updated with all the recent changes you have committed locally.
