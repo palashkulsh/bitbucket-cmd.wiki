@@ -2,7 +2,7 @@ How to list all the PR in the current repo
 Simple
 $> bitbucket pr -l
 
-1. ### To list all PR in current repo created by **current user** {you} 
+### 1. To list all PR in current repo created by **current user** {you} 
 * $> bitbucket pr -l
 2. ### To list all PR in current repo created by a **particular user** . Here username should be that user's bitbucket username {someone else}
 * $> bitbucket pr -l USERNAME
