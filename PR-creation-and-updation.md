@@ -14,4 +14,27 @@ Eg. You want to make some changes in master branch of your repository
 3. In above example **master branch is destination branch** and **new_br is source branch**
 create a new branch by $> git checkout -b your_branch_name
 
-now create PR by $> bitbucket pr -c [this will create pr from source current branch to destination master i.e. your branch will merge in master]
+### Creating Pull request
+now create PR by $> **bitbucket pr -c -s new_branch -t destination_branch** [this will create pr from source current branch to destination master i.e. your branch will merge in destination_branch]
+
+_in above example PR can be created by **bitbucket pr -c -s new_br -t master**_
+
+### Shortcut for creating pull request
+Most of the time you would be creating pull request from current branch with master as destination branch . For this you just need to do **bitbucket pr -c** . _this would automatically take current branch as source branch and master as destination branch_.
+
+### Updating pull request
+Now everytime you commit some changes locally, your pull request would get stale if its not updated with changes from destination branch and source branch. There are two ways to keep your pull request up to date. 
+
+**Manual** 
+1. git checkout master
+2. git pull --rebase
+3. git checkout source_branch
+4. git pull --rebase
+5. git merge destination_branch
+6. git push origin source_branch
+
+**Automatic**
+1. bitbucket pr -c
+    *     This will do all the steps mentioned above in manual steps in just one line. 
+
+Voila your pull request is updated with all the recent changes you have committed locally.
