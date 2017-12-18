@@ -12,3 +12,5 @@ $> bitbucket pr -l
 * $> bitbucket pr -r
 5. ### Now if you wish to list all your PR across all given repo in the system {which are given in bitbucket config file of the system} 
 * $> bitbucket pr -G
+6. ### List all your merged PRs
+* $> bitbucket pr -M
