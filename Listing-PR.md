@@ -1,6 +1,8 @@
 How to list all the PR in the current repo
+
 Simple
-$> bitbucket pr -l             [small L]
+
+**bitbucket pr -l             [small L]**
 
 ### 1. To list all PR in current repo created by **current user** {you} 
 *  bitbucket pr -l
